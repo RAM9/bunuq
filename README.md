@@ -1,3 +1,5 @@
+0-new
+1-pr
 = DESCRIPTION:
 
 BUNUQ is a bot that lives in #hscool - it is based first on Tocho - then rewritten with irc
